@@ -11,7 +11,8 @@ A local-first Windows desktop utility built with **C# and WPF**. ClipVault does 
 - Pin/unpin entries and delete individual entries.
 - Clear all clipboard history.
 - Keeps up to 250 recent entries.
-- <img width="937" height="643" alt="image" src="https://github.com/user-attachments/assets/b56d7a8a-f4be-4765-b7a3-d4e8d948c391" />
+<img width="939" height="633" alt="{D567E907-1A24-4BF8-ACA4-C3FAF83837E3}" src="https://github.com/user-attachments/assets/e52f1831-3bda-4ca3-9e29-5ebb263ecfc7" /> (i actually used this for this project)
+
 
 
 ### Sticky Notes
@@ -22,14 +23,16 @@ A local-first Windows desktop utility built with **C# and WPF**. ClipVault does 
 - Notes stay on top of other windows until hidden.
 - Hide and show all notes with a global shortcut.
 - Double-click a note in the Notes page to show it.
-<img width="939" height="640" alt="image" src="https://github.com/user-attachments/assets/2dc58a47-9e96-4a6e-9fda-291047f1e243" />
+<img width="934" height="637" alt="{BB6DFC65-B449-4D9C-9136-138D0450EE65}" src="https://github.com/user-attachments/assets/c21a5dea-4c7b-4f9d-a14c-1e17cc18014a" />
+
 
 
 ### Color Picker
 - Sample a pixel anywhere on the screen.
 - View and copy HEX and RGB values.
 - Save favorite colors locally; double-click a saved color to copy its HEX value.
-<img width="937" height="640" alt="image" src="https://github.com/user-attachments/assets/1bc8a39e-fddb-4c23-a0cc-a7227e6bccd2" />
+<img width="932" height="634" alt="{4BA8172E-F035-4756-94D2-D89667569D1A}" src="https://github.com/user-attachments/assets/84b6b97c-ffba-4009-9078-33706f98e99d" />
+
 
 
 ### General
@@ -39,7 +42,8 @@ A local-first Windows desktop utility built with **C# and WPF**. ClipVault does 
 - Remembers the main window position.
 - Local JSON storage in `%LOCALAPPDATA%\Kappoz\ClipVault`.
 - Custom ClipVault application icon for the executable and taskbar.
-<img width="939" height="638" alt="image" src="https://github.com/user-attachments/assets/7bedbaaf-8143-4bc6-9c9f-fc4a27d228e5" />
+<img width="932" height="637" alt="{4D49294E-5B7C-432A-9A9D-1045FACE1FD3}" src="https://github.com/user-attachments/assets/e6d1e0a1-e0fa-4923-a1fd-3b1b291953bf" />
+
 
 
 ## Default shortcuts
