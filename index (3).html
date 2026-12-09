@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ClipVault is a free, locally stored Windows utility for clipboard history, sticky notes, and quick color picking.">
+<meta name="theme-color" content="#24699d">
+<title>ClipVault - Your little desktop toolbox</title>
+<style>
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background: #dceaf5;
+    color: #333;
+    font-size: 13px;
+}
+a { color: #28699b; }
+.top {
+    background: linear-gradient(#347bb5, #164c7d);
+    border-bottom: 4px solid #0d365b;
+    color: white;
+    padding: 20px 0;
+}
+.container { width: 900px; max-width: 95%; margin: auto; }
+.brandline { display: flex; align-items: center; gap: 13px; }
+.logo {
+    width: 62px; height: 62px; object-fit: contain;
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 12px; background: rgba(255,255,255,.12);
+    box-shadow: inset 0 1px 4px rgba(255,255,255,.35), 0 2px 5px #123b60;
+}
+.brand { font-size: 34px; font-weight: bold; text-shadow: 2px 2px #123b60; }
+.brand span { color: #a8e8ff; }
+.tagline { margin-top: 5px; color: #d7edff; }
+.nav {
+    background: linear-gradient(#fdfdfd, #d7d7d7);
+    border-bottom: 1px solid #aaa;
+    padding: 10px;
+}
+.nav a { color: #174e7e; text-decoration: none; font-weight: bold; margin-right: 22px; }
+.nav a:hover { text-decoration: underline; }
+.content { margin-top: 25px; display: grid; grid-template-columns: 2fr 1fr; gap: 18px; }
+.panel { background: white; border: 1px solid #a7bac9; box-shadow: 0 2px 5px #b5c6d3; margin-bottom: 18px; }
+.panel-title {
+    background: linear-gradient(#eaf5ff, #bad7ee);
+    border-bottom: 1px solid #9dbbd3;
+    padding: 10px; color: #174e7e; font-size: 15px; font-weight: bold;
+}
+.panel-body { padding: 16px; line-height: 1.7; }
+.hero { text-align: center; padding: 27px 18px; }
+.hero h1 { color: #175a91; font-size: 27px; line-height: 1.25; margin: 5px 0 10px; }
+.hero p { color: #555; font-size: 14px; max-width: 540px; margin: 0 auto; }
+.pill {
+    display: inline-block; margin-bottom: 10px; padding: 4px 10px;
+    color: #175a91; background: #e6f4ff; border: 1px solid #b5d8f1;
+    border-radius: 20px; font-size: 11px; font-weight: bold;
+}
+.download {
+    display: inline-block; margin: 17px auto 9px; padding: 15px 30px;
+    background: linear-gradient(#55b9f2, #2478ce); border: 1px solid #1762ad;
+    border-radius: 7px; color: white; font-size: 20px; font-weight: bold;
+    text-decoration: none; text-shadow: 1px 1px #185a9c;
+    box-shadow: inset 0 2px 2px #bce8ff, 0 3px 4px #999;
+}
+.download:hover { background: linear-gradient(#75cbfa, #328ce0); }
+.small { color: #777; font-size: 11px; }
+.feature { padding: 7px 0; border-bottom: 1px dashed #ddd; }
+.feature:last-child { border-bottom: 0; }
+.check { color: #269c25; font-weight: bold; margin-right: 7px; }
+.notice { background: #fff9d9; border: 1px solid #e4d48a; padding: 10px; color: #705f21; margin-top: 12px; }
+.stat { color: #267cba; font-weight: bold; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 13px 0; }
+.steps { margin: 0; padding-left: 22px; }
+.steps li { padding: 3px 0; }
+.footer { text-align: center; color: #777; padding: 25px 10px; font-size: 11px; }
+.footer a { color: #28699b; }
+@media(max-width: 650px) {
+    .content { grid-template-columns: 1fr; }
+    .brand { font-size: 28px; }
+    .nav a { display: inline-block; margin: 4px 14px 4px 0; }
+    .hero h1 { font-size: 23px; }
+    .logo { width: 54px; height: 54px; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+    <div class="container">
+        <div class="brandline">
+            <img class="logo" src="clipvault-logo.png" alt="ClipVault logo">
+            <div>
+                <div class="brand">Clip<span>Vault</span></div>
+                <div class="tagline">Your handy little toolbox, right on the desktop.</div>
+            </div>
+        </div>
+    </div>
+</header>
+<nav class="nav">
+    <div class="container">
+        <a href="#home">HOME</a>
+        <a href="#features">FEATURES</a>
+        <a href="#how-it-works">HOW IT WORKS</a>
+        <a href="#downloads">DOWNLOADS</a>
+    </div>
+</nav>
+
+<main class="container" id="home">
+    <div class="content">
+        <div>
+            <section class="panel">
+                <div class="panel-title">Welcome to ClipVault!</div>
+                <div class="panel-body hero">
+                    <div class="pill">FREE WINDOWS UTILITY</div>
+                    <h1>Your clipboard, notes, and colors. All in one place.</h1>
+                    <p>ClipVault keeps the little things you use every day close at hand. Browse copied text, stick notes to your desktop, and grab colors from anywhere on your screen.</p>
+                    <a class="download" href="ClipVault_0.1.5_Source.zip" download="ClipVault_0.1.5_Source.zip">Download ClipVault 0.1.5</a>
+                    <div class="small">Windows • Free • Locally stored • No account required</div>
+                    <div class="notice"><b>LOCAL BY DESIGN:</b> Your clipboard history, notes, and saved colors stay on your PC. ClipVault does not need an account or cloud storage.</div>
+                </div>
+            </section>
+
+            <section class="panel" id="features">
+                <div class="panel-title">ClipVault Features</div>
+                <div class="panel-body">
+                    <div class="feature"><span class="check">✓</span><b>Clipboard history</b> - Find old copied text, search your history, pin useful entries, and copy them again.</div>
+                    <div class="feature"><span class="check">✓</span><b>Desktop sticky notes</b> - Create notes, choose colors, and keep them visible above other windows.</div>
+                    <div class="feature"><span class="check">✓</span><b>Quick color picker</b> - Pick a color from your screen and copy its HEX or RGB value.</div>
+                    <div class="feature"><span class="check">✓</span><b>Custom hotkeys</b> - Open tools quickly with keyboard shortcuts you can customize.</div>
+                    <div class="feature"><span class="check">✓</span><b>Remembers your setup</b> - Notes and window positions are saved locally.</div>
+                    <div class="feature"><span class="check">✓</span><b>Optional startup</b> - Choose whether ClipVault launches when Windows starts.</div>
+                </div>
+            </section>
+
+            <section class="panel" id="how-it-works">
+                <div class="panel-title">How does it work?</div>
+                <div class="panel-body">
+                    <ol class="steps">
+                        <li>Download and extract the ClipVault source ZIP.</li>
+                        <li>Run <b>Build.bat</b> to publish the Windows app.</li>
+                        <li>Find <b>ClipVault.exe</b> in the generated <b>Build</b> folder.</li>
+                        <li>Open ClipVault and set up the tools and hotkeys you want.</li>
+                    </ol>
+                    <p>ClipVault is designed to keep its data on your computer, rather than sending it to an online service.</p>
+                </div>
+            </section>
+        </div>
+
+        <aside>
+            <section class="panel">
+                <div class="panel-title">Program Information</div>
+                <div class="panel-body">
+                    <b>Software:</b> ClipVault<br>
+                    <b>Developer:</b> Kappoz<br>
+                    <b>Version:</b> 0.1.5<br>
+                    <b>Platform:</b> Windows 10 / 11<br>
+                    <b>Price:</b> <span class="stat">FREE</span><br>
+                    <b>Storage:</b> Local on your PC
+                    <hr>
+                    <div class="small">ClipVault is an independent project and is not affiliated with Microsoft.</div>
+                </div>
+            </section>
+
+            <section class="panel" id="downloads">
+                <div class="panel-title">Download ClipVault</div>
+                <div class="panel-body">
+                    <b>Version 0.1.5</b>
+                    <p>Get the source package and build your own Windows executable.</p>
+                    <a href="ClipVault_0.1.5_Source.zip" download="ClipVault_0.1.5_Source.zip">Download source ZIP →</a><br><br>
+                    <a href="https://github.com/Kappoz/ClipVault" target="_blank" rel="noopener noreferrer">View ClipVault on GitHub →</a>
+                    <hr>
+                    <b>Build instructions</b>
+                    <p>Extract the ZIP, then run <b>Build.bat</b>. The published app will appear in the <b>Build</b> folder.</p>
+                    <div class="small">Requires the .NET 8 SDK to build from source. A ready-to-run EXE is not currently published.</div>
+                </div>
+            </section>
+
+            <section class="panel">
+                <div class="panel-title">Keyboard Shortcuts</div>
+                <div class="panel-body">
+                    <b>Open ClipVault</b><br><span class="stat">Ctrl + Shift + Space</span>
+                    <hr>
+                    <b>Show / hide sticky notes</b><br><span class="stat">Ctrl + Shift + N</span>
+                    <hr>
+                    <b>Color picker</b><br><span class="stat">Ctrl + Shift + C</span>
+                    <hr>
+                    <b>Clipboard history</b><br><span class="stat">Ctrl + Shift + V</span>
+                    <div class="small">Hotkeys can be changed in the app settings.</div>
+                </div>
+            </section>
+        </aside>
+    </div>
+</main>
+
+<footer class="footer">
+    ClipVault © Kappoz 2026<br>
+    Your handy little toolbox, right on the desktop.<br><br>
+    <a href="#home">Back to top</a> |
+    <a href="#downloads">Downloads</a>
+</footer>
+</body>
+</html>
