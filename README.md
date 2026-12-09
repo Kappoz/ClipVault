@@ -11,6 +11,8 @@ A local-first Windows desktop utility built with **C# and WPF**. ClipVault does 
 - Pin/unpin entries and delete individual entries.
 - Clear all clipboard history.
 - Keeps up to 250 recent entries.
+- <img width="937" height="643" alt="image" src="https://github.com/user-attachments/assets/b56d7a8a-f4be-4765-b7a3-d4e8d948c391" />
+
 
 ### Sticky Notes
 - Create independent desktop notes.
@@ -20,11 +22,15 @@ A local-first Windows desktop utility built with **C# and WPF**. ClipVault does 
 - Notes stay on top of other windows until hidden.
 - Hide and show all notes with a global shortcut.
 - Double-click a note in the Notes page to show it.
+<img width="939" height="640" alt="image" src="https://github.com/user-attachments/assets/2dc58a47-9e96-4a6e-9fda-291047f1e243" />
+
 
 ### Color Picker
 - Sample a pixel anywhere on the screen.
 - View and copy HEX and RGB values.
 - Save favorite colors locally; double-click a saved color to copy its HEX value.
+<img width="937" height="640" alt="image" src="https://github.com/user-attachments/assets/1bc8a39e-fddb-4c23-a0cc-a7227e6bccd2" />
+
 
 ### General
 - Customizable global shortcuts.
@@ -33,6 +39,8 @@ A local-first Windows desktop utility built with **C# and WPF**. ClipVault does 
 - Remembers the main window position.
 - Local JSON storage in `%LOCALAPPDATA%\Kappoz\ClipVault`.
 - Custom ClipVault application icon for the executable and taskbar.
+<img width="939" height="638" alt="image" src="https://github.com/user-attachments/assets/7bedbaaf-8143-4bc6-9c9f-fc4a27d228e5" />
+
 
 ## Default shortcuts
 
